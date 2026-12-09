@@ -77,3 +77,35 @@ footer {
   color: #64748b;
   font-size: 0.9rem;
 }
+
+/* Badge Skills */
+.skill-list {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.Badge {
+  background-color: #e0f2fe;
+  color: #0969a1;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Kartu Proyek */
+.project-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  background-color: #f8fafc;
+}
+
+.project-card h3 {
+  color: #0f172a;
+  margin-bottom: 0.35rem;
+}
